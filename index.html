@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savory Bites</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <h1 class="logo">Savory Bites</h1>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Welcome to Savory Bites</h2>
+        <p>Experience the finest cuisine in a cozy atmopsher</p>
+        <input
+          type="button"
+          class="cta-button"
+          onclick="scrollToMenu()"
+          value="View Our Menu"
+        />
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+      <h2>Our Specialisties</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>Grilled Salmon</h3>
+          <p>Fresh salmon with herbs and lemon butter sauce</p>
+          <span class="price">$24.99</span>
+        </div>
+        <div class="menu-item">
+          <h3>Beef Burger</h3>
+          <p>Angus beef with crispy bacon and special sauce</p>
+          <span class="price">$16.99</span>
+        </div>
+        <div class="menu-item">
+          <h3>Vegetarian Pasta</h3>
+          <p>Fresh pasta with seasonal vegetables and pasto</p>
+          <span class="price">$18.99</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>Our Story</h2>
+        <p>
+          Found in 2010, Savory Bites brings you the best of local cuisine with
+          a modern twist. Our chefs use only the freshest ingredients to create
+          memorable dining experiences
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2>Visit Us</h2>
+      <div class="contact-info">
+        <p>📞 (555) 123-4567</p>
+        <p>📧 info@savorybites.com</p>
+        <p>📍 123 Food Street, Culinary City</p>
+        <p>⏰ Hours: Mon-Sun 11AM - 10PM</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2023 Savory Bites. All rights reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
